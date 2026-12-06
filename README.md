@@ -22,11 +22,11 @@ ORCID: [0009-0003-7026-7026](https://orcid.org/0009-0003-7026-7026) · [contact@
 
 ---
 
-> **Revision note (November 2026).** The analysis in this repository was substantially extended during peer review.
-> Several conclusions of the July 2026 working paper (`Neupane_2026_Backtesting_VaR_SR11-7.pdf`) have been
-> **revised or withdrawn** in light of new evidence; see [What changed](#what-changed-since-the-july-2026-working-paper).
-> The `code/` folder reproduces every result of the revised version. The original notebook (`Data_python.ipynb`)
-> is kept unchanged for reference.
+> **Note on versions.** The accepted version of this paper (*The Journal of Risk Model Validation*, 2026)
+> supersedes the July 2026 working paper (`Neupane_2026_Backtesting_VaR_SR11-7.pdf`), which is kept for
+> reference together with the original notebook (`Data_python.ipynb`). Several conclusions were revised
+> during peer review; see [What changed](#what-changed-since-the-july-2026-working-paper).
+> The `code/` folder reproduces every result of the accepted version.
 
 ---
 
