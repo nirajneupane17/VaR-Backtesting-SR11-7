@@ -16,7 +16,7 @@ Quantitative Researcher, Korvane · Financial Economist, Calderyn Institute
 Founder, Wall Street Feed (WSF)  
 ORCID: [0009-0003-7026-7026](https://orcid.org/0009-0003-7026-7026) · [nirajneupane17@gmail.com](mailto:nirajneupane17@gmail.com)  
 
-**Status:** Revised version under journal review (November 2026)
+**Status:** **Accepted for publication in *The Journal of Risk Model Validation* (2026).**
 
 </div>
 
