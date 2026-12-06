@@ -14,7 +14,7 @@
 **Niraj Neupane, CA (ICAI)**  
 Quantitative Researcher, Korvane · Financial Economist, Calderyn Institute  
 Founder, Wall Street Feed (WSF)  
-ORCID: [0009-0003-7026-7026](https://orcid.org/0009-0003-7026-7026) · [nirajneupane17@gmail.com](mailto:contact@nirajneupane.com)  
+ORCID: [0009-0003-7026-7026](https://orcid.org/0009-0003-7026-7026) · [contact@nirajneupane.com](mailto:contact@nirajneupane.com)  
 
 **Status:** **Accepted for publication in *The Journal of Risk Model Validation* (2026).**
 
