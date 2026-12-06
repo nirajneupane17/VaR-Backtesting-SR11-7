@@ -206,9 +206,8 @@ quantile convention (simulated p = 0.32–0.39). At 99% FHS still fails the firs
 <div align="center">
 
 **Niraj Neupane, CA (ICAI)**  
-Quantitative Researcher, Korvane · Financial Economist, Calderyn Institute · Founder, Wall Street Feed (WSF)  
-MS Financial Economics · University of Wisconsin–Madison  
-ORCID: [0009-0003-7026-7026](https://orcid.org/0009-0003-7026-7026) · [nirajneupane17@gmail.com](mailto:nirajneupane17@gmail.com)
+Quantitative Researcher, Korvane · Financial Economist, Calderyn Institute · Founder, Wall Street Feed (WSF)    
+ORCID: [0009-0003-7026-7026](https://orcid.org/0009-0003-7026-7026) · [contact@nirajneupane.com](mailto:contact@nirajneupane.com)
 
 [github.com/nirajneupane17](https://github.com/nirajneupane17)
 
